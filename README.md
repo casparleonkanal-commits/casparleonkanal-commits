@@ -1,16 +1,14 @@
-## Hi there 👋
+## Hi 👋 I'm Caspar
 
-<!--
-**casparleonkanal-commits/casparleonkanal-commits** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a student interested in software development and EdTech.
+I like building small but useful projects and learning how real systems work.
 
-Here are some ideas to get you started:
+### What I'm learning
+- Git & GitHub
+- JavaScript / Python
+- Building real projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Goals
+- Build a strong GitHub portfolio
+- Get a junior summer job or internship in the future
+- Create my own EdTech tools
